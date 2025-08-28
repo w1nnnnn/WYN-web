@@ -1,0 +1,1287 @@
+/* 其他页面样式 - 黑色与粉色渲染晕染效果 */
+.page-body {
+    background: #000000;
+    position: relative;
+    overflow: hidden;
+}
+
+.page-body::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(ellipse at 20% 30%, rgba(247, 183, 199, 0.25) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 70%, rgba(247, 183, 199, 0.22) 0%, transparent 55%),
+        radial-gradient(ellipse at 40% 80%, rgba(247, 183, 199, 0.18) 0%, transparent 65%),
+        radial-gradient(ellipse at 90% 20%, rgba(247, 183, 199, 0.20) 0%, transparent 50%),
+        radial-gradient(ellipse at 60% 50%, rgba(247, 183, 199, 0.15) 0%, transparent 70%),
+        radial-gradient(ellipse at 10% 60%, rgba(247, 183, 199, 0.12) 0%, transparent 45%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* 页面内容区域 */
+.page-content {
+    min-height: 100vh;
+    padding-top: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    position: relative;
+    z-index: 1;
+}
+
+.content-container {
+    max-width: 800px;
+    width: 90%;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* 页面标题 */
+.page-title {
+    font-size: 2.5rem;
+    color: #F7B7C7;
+    text-align: center;
+    margin-bottom: 40px;
+    text-shadow: 0 0 20px rgba(247, 183, 199, 0.5);
+    font-weight: bold;
+}
+
+/* 个人经历页面样式 - 横向卡片布局 */
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.experience-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 25px;
+    border: 1px solid rgba(247, 183, 199, 0.2);
+    transition: all 0.3s ease;
+}
+
+.experience-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(247, 183, 199, 0.2);
+    border-color: rgba(247, 183, 199, 0.5);
+}
+
+.experience-card h2 {
+    color: #800080;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    border-bottom: 2px solid rgba(247, 183, 199, 0.3);
+    padding-bottom: 10px;
+}
+
+.experience-card p {
+    color: #333;
+    font-size: 12px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* 社交平台卡片样式 */
+.social-platforms {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.platform-card {
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 15px;
+    padding: 30px;
+    border: 1px solid rgba(247, 183, 199, 0.3);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.platform-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(247, 183, 199, 0.25);
+    border-color: rgba(247, 183, 199, 0.6);
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.platform-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.platform-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.xhs-card .platform-icon {
+    color: #ff2442;
+}
+
+.wechat-card .platform-icon {
+    color: #07c160;
+}
+
+.platform-title {
+    color: #F7B7C7;
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+    font-weight: bold;
+    text-shadow: 0 0 15px rgba(247, 183, 199, 0.4);
+    text-decoration: none !important;
+    border-bottom: none !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.xhs-card .platform-title {
+    text-decoration: none !important;
+    border-bottom: none !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.xhs-card a {
+    text-decoration: none !important;
+    border-bottom: none !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.platform-desc {
+    color: rgba(51, 51, 51, 0.8);
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* 联系页面样式 */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.contact-card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(255, 192, 203, 0.3);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.email-form-card {
+    background: rgba(255, 192, 203, 0.1);
+    border: 1px solid rgba(255, 192, 203, 0.3);
+}
+
+.about-me-card {
+    background: rgba(255, 182, 193, 0.1);
+    border: 1px solid rgba(255, 182, 193, 0.3);
+}
+
+.email-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea {
+    padding: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: rgba(255, 192, 203, 0.8);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.submit-btn {
+    padding: 12px 24px;
+    background: linear-gradient(135deg, #FFC0CB, #FFB6C1);
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    align-self: flex-start;
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 192, 203, 0.4);
+}
+
+
+
+/* 关于我板块样式 */
+.about-me-section {
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 15px;
+    padding: 30px;
+    border: 1px solid rgba(247, 183, 199, 0.3);
+    text-align: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.about-me-section:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(247, 183, 199, 0.25);
+    border-color: rgba(247, 183, 199, 0.6);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.section-title {
+    color: #F7B7C7;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+    text-shadow: 0 0 20px rgba(247, 183, 199, 0.4);
+}
+
+.about-text {
+    color: rgba(51, 51, 51, 0.7);
+    font-size: 14px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* 社交媒体链接样式 */
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin: 20px 0;
+}
+
+.social-item {
+    text-align: center;
+}
+
+.social-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.3s ease;
+}
+
+.social-link:hover {
+    transform: scale(1.1);
+}
+
+.social-icon {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 15px;
+    transition: all 0.3s ease;
+}
+
+.email-link .social-icon {
+    color: #0078d4;
+}
+
+.xhs-link .social-icon {
+    color: #ff2442;
+}
+
+.social-text {
+    color: #333;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.contact-info {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    background: rgba(247, 183, 199, 0.1);
+    border-radius: 15px;
+}
+
+.contact-info p {
+    color: #333;
+    font-size: 12px;
+    margin: 0;
+}
+
+/* 科技感元素 */
+.tech-elements {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.flowing-line {
+    position: absolute;
+    background: linear-gradient(90deg, transparent, #F7B7C7, transparent);
+    height: 1px;
+    border-radius: 0.5px;
+    animation: flow 8s linear infinite;
+}
+
+.line-1 {
+    top: 25%;
+    left: -100px;
+    width: 150px;
+    animation-delay: 0s;
+}
+
+.line-2 {
+    top: 65%;
+    right: -100px;
+    width: 120px;
+    animation-delay: 6s;
+}
+
+.line-3 {
+    bottom: 30%;
+    left: 50%;
+    width: 100px;
+    animation-delay: 3s;
+}
+
+.line-4 {
+    top: 45%;
+    right: -100px;
+    width: 130px;
+    animation-delay: 4s;
+}
+
+.line-5 {
+    bottom: 15%;
+    right: 30%;
+    width: 110px;
+    animation-delay: 5s;
+}
+
+@keyframes flow {
+    0% { transform: translateX(-100px); opacity: 0; }
+    10% { opacity: 1; }
+    90% { opacity: 1; }
+    100% { transform: translateX(100px); opacity: 0; }
+}
+
+.light-effect {
+    position: absolute;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(247, 183, 199, 0.2), transparent);
+    pointer-events: none;
+}
+
+.light-1 {
+    top: 20%;
+    left: 15%;
+    width: 60px;
+    height: 60px;
+    animation: pulse 6s ease-in-out infinite;
+}
+
+.light-2 {
+    bottom: 25%;
+    right: 25%;
+    width: 40px;
+    height: 40px;
+    animation: pulse 6s ease-in-out infinite 3s;
+}
+
+.light-3 {
+    top: 35%;
+    right: 15%;
+    width: 55px;
+    height: 55px;
+    animation: pulse 6s ease-in-out infinite 1s;
+}
+
+.light-4 {
+    bottom: 35%;
+    left: 25%;
+    width: 45px;
+    height: 45px;
+    animation: pulse 6s ease-in-out infinite 4s;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 0.2; transform: scale(1); }
+    50% { opacity: 0.4; transform: scale(1.1); }
+}
+
+/* 社交媒体链接样式 */
+.social-links {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 15px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    color: #fff;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.social-link:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.4);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.social-icon {
+    width: 20px;
+    height: 20px;
+    color: #ff2442;
+}
+
+.xiaohongshu-link:hover .social-icon {
+    color: #ff6b8a;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .content-container {
+        width: 95%;
+        padding: 30px 20px;
+    }
+    
+    .page-title {
+        font-size: 2rem;
+    }
+    
+    .social-links {
+        flex-direction: column;
+        gap: 40px;
+    }
+    
+    .social-icon {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .experience-card h2 {
+        font-size: 1.3rem;
+    }
+    
+    .experience-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .social-platforms {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    
+    .platform-title {
+        font-size: 1.4rem;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+    }
+    
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .flowing-line, .light-effect {
+        display: none;
+    }
+    
+    .flowing-line, .static-line, .tech-light, .diagonal-line, .light-effect, .pulse-dot, .highlight-effect {
+        display: none;
+    }
+    
+    .social-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .social-link {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .content-container {
+        padding: 20px 15px;
+    }
+    
+    .page-title {
+        font-size: 1.8rem;
+    }
+    
+    .article-title {
+        font-size: 1.1rem;
+    }
+    
+    .article-meta {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* 新增流动线条样式 */
+.flowing-line {
+    position: absolute;
+    height: 1px;
+    border-radius: 0.5px;
+    animation: flow 5s linear infinite; /* 加快流速：从8s改为5s */
+}
+
+/* 粉紫渐变线条 - 提高饱和度 */
+.line-1 {
+    background: linear-gradient(90deg, transparent, rgba(255, 105, 180, 0.9), rgba(221, 160, 221, 0.9), transparent);
+}
+
+/* 自然渐变线条 - 提高饱和度 */
+.line-2 {
+    background: linear-gradient(90deg, transparent, rgba(100, 149, 237, 0.8), rgba(50, 205, 50, 0.8), transparent);
+}
+
+/* 粉紫蓝渐变线条 - 提高饱和度 */
+.line-3 {
+    background: linear-gradient(90deg, transparent, rgba(255, 105, 180, 0.8), rgba(221, 160, 221, 0.8), rgba(100, 149, 237, 0.8), transparent);
+}
+
+/* 为不同页面设置不同的线条样式 */
+.page-body.experience-page .line-1 {
+    background: linear-gradient(90deg, transparent, rgba(255, 105, 180, 0.9), rgba(221, 160, 221, 0.9), transparent);
+}
+
+.page-body.articles-page .line-2 {
+    background: linear-gradient(90deg, transparent, rgba(100, 149, 237, 0.8), rgba(50, 205, 50, 0.8), transparent);
+}
+
+.page-body.contact-page .line-1 {
+    background: linear-gradient(90deg, transparent, rgba(255, 182, 193, 0.8), rgba(186, 85, 211, 0.8), transparent);
+}
+
+.line-1 {
+    top: 20%;
+    left: -200px;
+    width: 250px; /* 增加长度 */
+    animation-delay: 0s;
+}
+
+.line-2 {
+    top: 45%;
+    right: -200px;
+    width: 220px; /* 增加长度 */
+    animation-delay: 1.5s;
+}
+
+.line-3 {
+    bottom: 25%;
+    left: 50%;
+    width: 200px; /* 增加长度 */
+    animation-delay: 3s;
+}
+
+
+
+/* 斜向线条样式 */
+.diagonal-line {
+    position: absolute;
+    height: 2px;
+    border-radius: 1px;
+    animation: diagonalFlow 6s linear infinite;
+}
+
+.diagonal-1 {
+    top: 25%;
+    left: -150px;
+    width: 200px;
+    transform: rotate(45deg);
+    background: linear-gradient(90deg, transparent, rgba(255, 105, 180, 0.9), rgba(221, 160, 221, 0.9), transparent);
+    animation-delay: 0s;
+}
+
+.diagonal-2 {
+    top: 75%;
+    right: -150px;
+    width: 180px;
+    transform: rotate(-45deg);
+    background: linear-gradient(90deg, transparent, rgba(100, 149, 237, 0.8), rgba(50, 205, 50, 0.8), transparent);
+    animation-delay: 3s;
+}
+
+/* 固定线条样式 */
+.static-line {
+    position: absolute;
+    height: 1px;
+    border-radius: 0.5px;
+}
+
+.static-1 {
+    background: linear-gradient(90deg, transparent, rgba(51, 51, 51, 0.8), transparent);
+}
+
+.static-2 {
+    background: linear-gradient(90deg, transparent, rgba(255, 182, 193, 0.7), rgba(221, 160, 221, 0.7), transparent);
+}
+
+.static-1 {
+    top: 30%;
+    left: 15%;
+    width: 120px; /* 增加长度 */
+}
+
+.static-2 {
+    top: 60%;
+    right: 25%;
+    width: 140px; /* 增加长度 */
+}
+
+/* 科技感光线样式 */
+.tech-light {
+    position: absolute;
+    width: 2px;
+    border-radius: 1px;
+    animation: lightPulse 4s ease-in-out infinite;
+}
+
+.tech-light-1 {
+    background: linear-gradient(180deg, transparent, rgba(255, 182, 193, 0.7), rgba(221, 160, 221, 0.7), transparent);
+    box-shadow: 0 0 10px rgba(255, 182, 193, 0.4);
+}
+
+.tech-light-2 {
+    background: linear-gradient(180deg, transparent, rgba(173, 216, 230, 0.6), rgba(144, 238, 144, 0.6), transparent);
+    box-shadow: 0 0 10px rgba(173, 216, 230, 0.4);
+}
+
+.tech-light-1 {
+    height: 80px; /* 增加长度 */
+    top: 25%;
+    left: 30%;
+    animation-delay: 0s;
+}
+
+.tech-light-2 {
+    height: 70px; /* 增加长度 */
+    top: 65%;
+    right: 40%;
+    animation-delay: 2s;
+}
+
+
+
+/* 首页风格科技感元素样式 - 模仿首页但保持差异感 */
+.flowing-line {
+    position: absolute;
+    height: 1px;
+    border-radius: 0.5px;
+    animation: flow 5s linear infinite;
+}
+
+.static-line {
+    position: absolute;
+    height: 1px;
+    border-radius: 0.5px;
+}
+
+.light-effect {
+    position: absolute;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255, 105, 180, 0.3), transparent);
+    pointer-events: none;
+    animation: pulse 4s ease-in-out infinite;
+}
+
+.pulse-dot {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+    animation: pulseDot 3s ease-in-out infinite;
+}
+
+.highlight-effect {
+    position: absolute;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.6), transparent);
+    pointer-events: none;
+    animation: highlight 5s ease-in-out infinite;
+}
+
+/* 个人经历页面 - 粉紫渐变风格 */
+.page-body.experience-page .flowing-line {
+    background: linear-gradient(90deg, transparent, rgba(255, 105, 180, 0.9), rgba(221, 160, 221, 0.9), transparent);
+}
+
+.page-body.experience-page .static-line {
+    background: linear-gradient(90deg, transparent, rgba(255, 105, 180, 0.8), rgba(221, 160, 221, 0.8), transparent);
+}
+
+.page-body.experience-page .light-effect {
+    background: radial-gradient(circle, rgba(255, 105, 180, 0.4), transparent);
+}
+
+.page-body.experience-page .pulse-dot {
+    background: radial-gradient(circle, rgba(255, 105, 180, 0.9), transparent);
+}
+
+/* 个人文章页面 - 紫蓝渐变风格 */
+.page-body.articles-page .flowing-line {
+    background: linear-gradient(90deg, transparent, rgba(221, 160, 221, 0.8), rgba(100, 149, 237, 0.8), transparent);
+}
+
+.page-body.articles-page .static-line {
+    background: linear-gradient(90deg, transparent, rgba(221, 160, 221, 0.7), rgba(100, 149, 237, 0.7), transparent);
+}
+
+.page-body.articles-page .light-effect {
+    background: radial-gradient(circle, rgba(221, 160, 221, 0.4), transparent);
+}
+
+.page-body.articles-page .pulse-dot {
+    background: radial-gradient(circle, rgba(221, 160, 221, 0.9), transparent);
+}
+
+/* 交个朋友吧页面 - 粉紫蓝渐变风格 */
+.page-body.contact-page .flowing-line {
+    background: linear-gradient(90deg, transparent, rgba(255, 105, 180, 0.8), rgba(221, 160, 221, 0.8), rgba(100, 149, 237, 0.8), transparent);
+}
+
+.page-body.contact-page .static-line {
+    background: linear-gradient(90deg, transparent, rgba(255, 105, 180, 0.7), rgba(221, 160, 221, 0.7), rgba(100, 149, 237, 0.7), transparent);
+}
+
+.page-body.contact-page .light-effect {
+    background: radial-gradient(circle, rgba(255, 105, 180, 0.4), transparent);
+}
+
+.page-body.contact-page .pulse-dot {
+    background: radial-gradient(circle, rgba(255, 105, 180, 0.9), transparent);
+}
+
+/* 元素位置和尺寸设置 */
+.line-1 {
+    top: 20%;
+    left: -100px;
+    width: 200px;
+    animation-delay: 0s;
+}
+
+.line-2 {
+    top: 60%;
+    right: -100px;
+    width: 180px;
+    animation-delay: 1s;
+}
+
+.line-3 {
+    top: 40%;
+    left: -100px;
+    width: 160px;
+    animation-delay: 2s;
+}
+
+.line-4 {
+    top: 25%;
+    left: 50%;
+    width: 150px;
+    transform: rotate(45deg);
+}
+
+.line-5 {
+    bottom: 25%;
+    left: 20%;
+    width: 120px;
+    transform: rotate(-30deg);
+}
+
+.light-1 {
+    top: 25%;
+    left: 15%;
+    width: 80px;
+    height: 80px;
+    animation-delay: 0s;
+}
+
+.light-2 {
+    bottom: 25%;
+    right: 20%;
+    width: 60px;
+    height: 60px;
+    animation-delay: 2s;
+}
+
+.light-3 {
+    top: 70%;
+    left: 25%;
+    width: 50px;
+    height: 50px;
+    animation-delay: 1s;
+}
+
+.pulse-1 {
+    top: 15%;
+    left: 10%;
+    width: 12px;
+    height: 12px;
+    animation-delay: 0s;
+}
+
+.pulse-2 {
+    top: 75%;
+    right: 15%;
+    width: 8px;
+    height: 8px;
+    animation-delay: 1.5s;
+}
+
+.highlight-1 {
+    top: 35%;
+    right: 25%;
+    width: 40px;
+    height: 40px;
+    animation-delay: 0s;
+}
+
+.highlight-2 {
+    bottom: 60%;
+    left: 20%;
+    width: 30px;
+    height: 30px;
+    animation-delay: 2.5s;
+}
+
+/* 首页专属科技感元素样式 */
+.laser-beam {
+    position: absolute;
+    width: 2px;
+    background: linear-gradient(180deg, #ff0000, #ff6600, #ff0000);
+    box-shadow: 0 0 20px #ff0000, 0 0 40px #ff0000;
+    animation: laserScan 3s ease-in-out infinite;
+}
+
+.laser-1 {
+    height: 100px;
+    top: 10%;
+    left: 10%;
+    animation-delay: 0s;
+}
+
+.laser-2 {
+    height: 80px;
+    top: 50%;
+    right: 15%;
+    animation-delay: 1s;
+}
+
+.laser-3 {
+    height: 120px;
+    bottom: 20%;
+    left: 30%;
+    animation-delay: 2s;
+}
+
+.neon-arc {
+    position: absolute;
+    width: 60px;
+    height: 30px;
+    border: 3px solid #00ffff;
+    border-top: none;
+    border-radius: 0 0 60px 60px;
+    box-shadow: 0 0 15px #00ffff, 0 0 25px #00ffff;
+    animation: arcGlow 4s ease-in-out infinite;
+}
+
+.neon-arc-1 {
+    top: 20%;
+    left: 60%;
+    animation-delay: 0s;
+}
+
+.neon-arc-2 {
+    top: 70%;
+    right: 30%;
+    animation-delay: 2s;
+}
+
+.energy-orb {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background: radial-gradient(circle, #ffff00, #ffaa00, transparent);
+    border-radius: 50%;
+    box-shadow: 0 0 20px #ffff00, 0 0 40px #ffff00;
+    animation: orbFloat 5s ease-in-out infinite;
+}
+
+.energy-orb-1 {
+    top: 30%;
+    left: 80%;
+    animation-delay: 0s;
+}
+
+.energy-orb-2 {
+    top: 80%;
+    left: 20%;
+    animation-delay: 2.5s;
+}
+
+.tech-ribbon {
+    position: absolute;
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, #ff00ff, #00ffff, #ff00ff);
+    box-shadow: 0 0 10px #ff00ff, 0 0 20px #00ffff;
+    animation: ribbonWave 6s ease-in-out infinite;
+}
+
+.tech-ribbon-1 {
+    top: 40%;
+    left: 5%;
+    animation-delay: 0s;
+}
+
+.tech-ribbon-2 {
+    top: 90%;
+    right: 10%;
+    animation-delay: 3s;
+}
+
+.hologram-ring {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    border: 2px solid #00ff00;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(0, 255, 0, 0.1), transparent);
+    box-shadow: 0 0 15px #00ff00, inset 0 0 15px rgba(0, 255, 0, 0.1);
+    animation: ringPulse 4s ease-in-out infinite;
+}
+
+.hologram-ring-1 {
+    top: 25%;
+    left: 40%;
+    animation-delay: 0s;
+}
+
+.hologram-ring-2 {
+    top: 65%;
+    right: 10%;
+    animation-delay: 2s;
+}
+
+.cyber-storm {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    background: 
+        conic-gradient(from 0deg, transparent, #ff0080, transparent, #8000ff, transparent);
+    border-radius: 50%;
+    animation: stormRotate 8s linear infinite;
+    filter: blur(1px);
+}
+
+.cyber-storm-1 {
+    top: 15%;
+    left: 25%;
+    animation-delay: 0s;
+}
+
+.cyber-storm-2 {
+    top: 75%;
+    right: 25%;
+    animation-delay: 4s;
+}
+
+/* 新增流动线条动画 */
+@keyframes lightPulse {
+    0%, 100% { 
+        opacity: 0.3; 
+        transform: scaleY(1); 
+    }
+    50% { 
+        opacity: 0.8; 
+        transform: scaleY(1.2); 
+    }
+}
+
+/* 斜向线条动画 - 沿着线条方向流动 */
+@keyframes diagonalFlow {
+    0% { 
+        transform: translate(-150px, -150px) rotate(45deg); 
+        opacity: 0; 
+    }
+    20% { 
+        opacity: 1; 
+    }
+    80% { 
+        opacity: 1; 
+    }
+    100% { 
+        transform: translate(150px, 150px) rotate(45deg); 
+        opacity: 0; 
+    }
+}
+
+/* 首页风格科技感元素动画 */
+@keyframes neonFlow {
+    0% { 
+        transform: translateX(-120px); 
+        opacity: 0; 
+    }
+    20% { 
+        opacity: 1; 
+    }
+    80% { 
+        opacity: 1; 
+    }
+    100% { 
+        transform: translateX(120px); 
+        opacity: 0; 
+    }
+}
+
+@keyframes lightBeam {
+    0%, 100% { 
+        opacity: 0.3; 
+        transform: scaleY(1); 
+    }
+    50% { 
+        opacity: 1; 
+        transform: scaleY(1.2); 
+    }
+}
+
+@keyframes energyPulse {
+    0%, 100% { 
+        opacity: 0.3; 
+        transform: scale(1); 
+        box-shadow: 0 0 20px #00ff00, inset 0 0 20px rgba(0, 255, 0, 0.1);
+    }
+    50% { 
+        opacity: 0.8; 
+        transform: scale(1.1); 
+        box-shadow: 0 0 30px #00ff00, inset 0 0 30px rgba(0, 255, 0, 0.2);
+    }
+}
+
+@keyframes auraRotate {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+@keyframes gridFlicker {
+    0%, 100% { 
+        opacity: 0.3; 
+    }
+    50% { 
+        opacity: 0.8; 
+    }
+}
+
+@keyframes cyberPulse {
+    0%, 100% { 
+        opacity: 0.6; 
+        transform: scale(1); 
+    }
+    50% { 
+        opacity: 1; 
+        transform: scale(1.3); 
+    }
+}
+
+@keyframes neonPulse {
+    0%, 100% { 
+        opacity: 0.4; 
+        transform: scale(1); 
+        box-shadow: 0 0 15px #00ffff;
+    }
+    50% { 
+        opacity: 0.8; 
+        transform: scale(1.1); 
+        box-shadow: 0 0 25px #00ffff, 0 0 35px #00ffff;
+    }
+}
+
+@keyframes quantumShift {
+    0%, 100% { 
+        opacity: 0.4; 
+        transform: scale(1) rotate(0deg); 
+    }
+    25% { 
+        opacity: 0.7; 
+        transform: scale(1.1) rotate(90deg); 
+    }
+    50% { 
+        opacity: 0.9; 
+        transform: scale(1.2) rotate(180deg); 
+    }
+    75% { 
+        opacity: 0.7; 
+        transform: scale(1.1) rotate(270deg); 
+    }
+}
+
+@keyframes orbFloat {
+    0%, 100% { 
+        transform: translateY(0px) scale(1); 
+        opacity: 0.6;
+    }
+    50% { 
+        transform: translateY(-20px) scale(1.2); 
+        opacity: 1;
+    }
+}
+
+@keyframes waveFlow {
+    0% { 
+        transform: translateX(-100px); 
+        opacity: 0; 
+    }
+    25% { 
+        opacity: 1; 
+    }
+    75% { 
+        opacity: 1; 
+    }
+    100% { 
+        transform: translateX(100px); 
+        opacity: 0; 
+    }
+}
+
+/* 首页专属科技感元素动画 */
+@keyframes laserScan {
+    0%, 100% { 
+        opacity: 0.3; 
+        transform: scaleY(1); 
+    }
+    50% { 
+        opacity: 1; 
+        transform: scaleY(1.5); 
+    }
+}
+
+@keyframes arcGlow {
+    0%, 100% { 
+        opacity: 0.4; 
+        box-shadow: 0 0 15px #00ffff, 0 0 25px #00ffff;
+    }
+    50% { 
+        opacity: 0.8; 
+        box-shadow: 0 0 25px #00ffff, 0 0 35px #00ffff, 0 0 45px #00ffff;
+    }
+}
+
+@keyframes orbFloat {
+    0%, 100% { 
+        transform: translateY(0px) scale(1); 
+        opacity: 0.6;
+    }
+    50% { 
+        transform: translateY(-20px) scale(1.2); 
+        opacity: 1;
+    }
+}
+
+@keyframes ribbonWave {
+    0%, 100% { 
+        transform: translateX(0px) rotate(0deg); 
+        opacity: 0.7;
+    }
+    25% { 
+        transform: translateX(10px) rotate(5deg); 
+        opacity: 1;
+    }
+    75% { 
+        transform: translateX(-10px) rotate(-5deg); 
+        opacity: 1;
+    }
+}
+
+@keyframes ringPulse {
+    0%, 100% { 
+        opacity: 0.3; 
+        transform: scale(1); 
+        box-shadow: 0 0 15px #00ff00, inset 0 0 15px rgba(0, 255, 0, 0.1);
+    }
+    50% { 
+        opacity: 0.8; 
+        transform: scale(1.1); 
+        box-shadow: 0 0 25px #00ff00, inset 0 0 25px rgba(0, 255, 0, 0.2);
+    }
+}
+
+@keyframes stormRotate {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
